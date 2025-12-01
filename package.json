@@ -1,5 +1,5 @@
 {
-  "name": "@taiyokimura/nextjs-docs-mcp",
+  "name": "@iflow-mcp/nextjs-docs-mcp",
   "version": "1.0.3",
   "description": "MCP server providing access to Next.js documentation URLs without AI dependency",
   "type": "module",
